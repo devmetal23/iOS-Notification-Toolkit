@@ -42,7 +42,6 @@ Guideline numbers refer to the [App Review Guidelines](https://developer.apple.c
 | `[TERMS URL]` | `listing.md`, `terms-of-use.md` |
 | `[SUPPORT URL]` | `listing.md` |
 | `[CONTACT EMAIL]` | `listing.md`, `privacy-policy.md`, `terms-of-use.md` |
-| `[DEVELOPER NAME]` | `listing.md`, `privacy-policy.md`, `terms-of-use.md` |
 | `[EFFECTIVE DATE]` | `privacy-policy.md`, `terms-of-use.md` |
 
 ## Open questions

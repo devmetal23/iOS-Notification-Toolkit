@@ -8,7 +8,7 @@ enum AppGroup {
     /// Set per build in Config/Base.xcconfig and written to each target's Info.plist.
     static let identifier: String =
         (Bundle.main.object(forInfoDictionaryKey: "AppGroupIdentifier") as? String)
-        ?? "group.com.devmetal23.notificationtoolkit"
+        ?? "group.com.hexadlabs.notificationtoolkit"
 
     static var containerURL: URL {
         guard let url = FileManager.default.containerURL(forSecurityApplicationGroupIdentifier: identifier) else {

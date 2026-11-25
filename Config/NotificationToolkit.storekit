@@ -15,7 +15,7 @@
           "locale" : "en_US"
         }
       ],
-      "productID" : "com.devmetal23.notificationtoolkit.pro.lifetime",
+      "productID" : "com.hexadlabs.notificationtoolkit.pro.lifetime",
       "referenceName" : "Pro Lifetime",
       "type" : "NonConsumable"
     }
@@ -60,7 +60,7 @@
               "locale" : "en_US"
             }
           ],
-          "productID" : "com.devmetal23.notificationtoolkit.pro.yearly",
+          "productID" : "com.hexadlabs.notificationtoolkit.pro.yearly",
           "recurringSubscriptionPeriod" : "P1Y",
           "referenceName" : "Pro Yearly",
           "subscriptionGroupID" : "21582731",

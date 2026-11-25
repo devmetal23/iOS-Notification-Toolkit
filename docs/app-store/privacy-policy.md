@@ -4,7 +4,7 @@
 
 Effective date: [EFFECTIVE DATE]
 
-Notification Toolkit is made by [DEVELOPER NAME] ("we"). This policy explains what the app stores, where it stores it, and what we collect. The short version: your notification history stays on your iPhone. We don't collect it, see it or share it.
+Notification Toolkit is made by Hexad Labs LLC ("we"). This policy explains what the app stores, where it stores it, and what we collect. The short version: your notification history stays on your iPhone. We don't collect it, see it or share it.
 
 ## The short version
 

@@ -5,7 +5,7 @@ import WidgetKit
 /// Kind string for the Today widget, kept outside the `Widget` type so
 /// nonisolated code can name it.
 enum TodayWidgetKind {
-    static let kind = "com.devmetal23.notificationtoolkit.widgets.today"
+    static let kind = "com.hexadlabs.notificationtoolkit.widgets.today"
 }
 
 /// One point on the Today widget's timeline.

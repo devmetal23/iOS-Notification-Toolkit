@@ -4,10 +4,10 @@ import Foundation
 /// `Config/NotificationToolkit.storekit` declares the same IDs for local testing.
 enum ProProducts {
     /// Auto-renewable subscription in group "Pro": $19.99 a year with a 7-day free trial.
-    static let yearly = "com.devmetal23.notificationtoolkit.pro.yearly"
+    static let yearly = "com.hexadlabs.notificationtoolkit.pro.yearly"
 
     /// Non-consumable: $39.99 once.
-    static let lifetime = "com.devmetal23.notificationtoolkit.pro.lifetime"
+    static let lifetime = "com.hexadlabs.notificationtoolkit.pro.lifetime"
 
     /// Every product that grants Pro, in paywall order.
     static let all: [String] = [yearly, lifetime]

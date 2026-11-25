@@ -115,7 +115,7 @@ First release. Save notifications from the apps you set up in Shortcuts, then fi
 | Privacy Policy URL (required) | `[PRIVACY POLICY URL]`, hosting `privacy-policy.md` |
 | Support URL (required) | `[SUPPORT URL]`, a page with `[CONTACT EMAIL]` |
 | License Agreement | Leave blank to use Apple's Standard EULA (see `terms-of-use.md`) |
-| Copyright | `2026 [DEVELOPER NAME]` |
+| Copyright | `2026 Hexad Labs LLC` |
 
 ## Screenshots
 

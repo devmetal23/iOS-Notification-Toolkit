@@ -6,7 +6,7 @@ import WidgetKit
 /// Identifies the Control Center logging toggle (FR-18), so the app and the
 /// intent can reload just that control.
 enum LoggingControlKind {
-    static let kind = "com.devmetal23.notificationtoolkit.widgets.logging"
+    static let kind = "com.hexadlabs.notificationtoolkit.widgets.logging"
 }
 
 /// Pauses or resumes logging from the Control Center toggle (FR-18). Pro only.

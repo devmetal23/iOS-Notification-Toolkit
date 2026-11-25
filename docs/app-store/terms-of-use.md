@@ -31,7 +31,7 @@ Publish the page below at `[TERMS URL]`. Link to it from:
 
 Effective date: [EFFECTIVE DATE]
 
-Notification Toolkit is made by [DEVELOPER NAME]. Your use of the app is governed by Apple's Standard Licensed Application End User License Agreement: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Notification Toolkit is made by Hexad Labs LLC. Your use of the app is governed by Apple's Standard Licensed Application End User License Agreement: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 
 The points below explain how Notification Toolkit Pro is sold and billed. They add detail. They don't change Apple's Standard EULA. If anything here conflicts with it, the Standard EULA applies.
 

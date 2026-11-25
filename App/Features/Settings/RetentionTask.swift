@@ -9,7 +9,7 @@ import UserNotifications
 /// without the UI. `@concurrent` keeps the store work off the caller's actor.
 enum RetentionTask {
     /// Must match BGTaskSchedulerPermittedIdentifiers in project.yml.
-    static let identifier = "\(Bundle.main.bundleIdentifier ?? "com.devmetal23.notificationtoolkit").retention"
+    static let identifier = "\(Bundle.main.bundleIdentifier ?? "com.hexadlabs.notificationtoolkit").retention"
 
     /// How long until the system may run the next cleanup.
     static let refreshInterval: TimeInterval = 12 * 60 * 60

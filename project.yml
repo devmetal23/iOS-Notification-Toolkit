@@ -3,7 +3,7 @@
 name: NotificationToolkit
 
 options:
-  bundleIdPrefix: com.devmetal23
+  bundleIdPrefix: com.hexadlabs
   deploymentTarget:
     iOS: "27.0"
   developmentLanguage: en
